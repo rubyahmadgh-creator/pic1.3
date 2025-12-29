@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>لعبة صوت المد الألف</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- مشهد اللعبة مباشرة -->
+  <main id="game" class="game">
+    <!-- فيديو فريد -->
+    <div class="fareed-video">
+      <video id="fareed" src="https://raw.githubusercontent.com/rubyahmadgh-creator/1.3/main/Fareed%20speek.mp4"
+             muted playsinline></video>
+    </div>
+
+    <!-- الصورة الكبيرة -->
+    <section class="scene">
+      <img src="https://raw.githubusercontent.com/rubyahmadgh-creator/1.3/main/wordA.jpg" alt="صورة تعليمية">
+
+      <!-- وعاء -->
+      <div class="hotspot" style="left: 21%; top: 52%; width: 12%; height: 14%;"
+           data-sound="https://raw.githubusercontent.com/rubyahmadgh-creator/1.3/main/bowl.mp3"></div>
+
+      <!-- ستارة -->
+      <div class="hotspot" style="left: 75%; top: 10%; width: 15%; height: 35%;"
+           data-sound="https://raw.githubusercontent.com/rubyahmadgh-creator/1.3/main/curtain.mp3"></div>
+
+      <!-- عزف/لعب -->
+      <div class="hotspot" style="left: 62%; top: 60%; width: 14%; height: 18%;"
+           data-sound="https://raw.githubusercontent.com/rubyahmadgh-creator/1.3/main/plays.mp3"></div>
+
+      <!-- سجادة -->
+      <div class="hotspot" style="left: 55%; top: 75%; width: 30%; height: 20%;"
+           data-sound="https://raw.githubusercontent.com/rubyahmadgh-creator/1.3/main/rug.mp3"></div>
+
+      <!-- طاولة -->
+      <div class="hotspot" style="left: 33%; top: 48%; width: 12%; height: 10%;"
+           data-sound="https://raw.githubusercontent.com/rubyahmadgh-creator/1.3/main/table.mp3"></div>
+
+      <!-- نافذة -->
+      <div class="hotspot" style="left: 78%; top: 25%; width: 12%; height: 20%;"
+           data-sound="https://raw.githubusercontent.com/rubyahmadgh-creator/1.3/main/window.mp3"></div>
+    </section>
+
+    <!-- زر الخروج -->
+    <button id="exit-btn" class="exit-btn">خروج</button>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,61 @@
+body {
+  margin: 0;
+  font-family: "Comic Sans MS", Tahoma, sans-serif;
+  background: linear-gradient(135deg, #ff9ff3, #feca57, #1dd1a1, #54a0ff);
+  text-align: center;
+}
+
+/* مشهد اللعبة */
+.game {
+  position: relative;
+  min-height: 100vh;
+  padding: 1rem;
+}
+
+/* الفيديو */
+.fareed-video {
+  position: fixed;
+  right: 0.5rem;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 180px;
+}
+
+.fareed-video video {
+  width: 100%;
+  border-radius: 12px;
+}
+
+/* الصورة */
+.scene {
+  position: relative;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.scene img {
+  width: 100%;
+  border-radius: 12px;
+}
+
+/* المناطق التفاعلية */
+.hotspot {
+  position: absolute;
+  background: rgba(255, 255, 255, 0);
+  cursor: pointer;
+}
+
+/* زر الخروج */
+.exit-btn {
+  position: fixed;
+  bottom: 1rem;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 1.2rem;
+  padding: 0.5rem 1.5rem;
+  border: none;
+  border-radius: 30px;
+  background: #ff6b6b;
+  color: #fff;
+  cursor: pointer;
+}
